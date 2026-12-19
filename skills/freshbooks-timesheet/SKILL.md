@@ -13,18 +13,13 @@ number here becomes a billing dispute later.
 ## 1. Compute the hours
 
 Follow the **hours-report** skill to scope the request and run its script — same
-date-range and project-selection rules, but with `--json`. It ships inside this plugin,
-so it is always present; `${CLAUDE_PLUGIN_ROOT}` resolves to wherever the plugin was
-installed and is the only correct way to reach it.
+date-range and project-selection rules, but with `--json`. It ships alongside this skill,
+in the folder next to this one.
 
 ```bash
-python3 "${CLAUDE_PLUGIN_ROOT}/skills/hours-report/scripts/session_hours.py" \
+python3 "${CLAUDE_SKILL_DIR}/../hours-report/scripts/session_hours.py" \
   --since 2026-08-18 --label myclient=-SomeProject --json
 ```
-
-If `CLAUDE_PLUGIN_ROOT` is unset, this skill is running from a checkout rather than an
-installed plugin; use `skills/hours-report/scripts/session_hours.py` relative to the repo
-root instead.
 
 Use each day's `billable_min` (already rounded per that skill's method) as the minutes to
 log. Keep `attention_mid_min` and `wall_min` on hand for the review table so the person
