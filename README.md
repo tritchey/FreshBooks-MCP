@@ -105,8 +105,9 @@ done
 claude mcp add --scope user freshbooks -- uv run --directory "$(pwd)" freshbooks-mcp
 ```
 
-Note that `${CLAUDE_PLUGIN_ROOT}` is unset under this arrangement; both skills say what to
-use instead. Validate manifest changes with `claude plugin validate . --strict`.
+`${CLAUDE_PLUGIN_ROOT}` is unset under this arrangement, so the skills find the hours-report
+script through `${CLAUDE_SKILL_DIR}` instead. Validate manifest changes with
+`claude plugin validate . --strict`.
 
 ## Use
 

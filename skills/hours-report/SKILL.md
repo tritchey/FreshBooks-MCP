@@ -27,7 +27,7 @@ guess would change the output materially.
 ## 2. Run the script
 
 ```bash
-python3 "${CLAUDE_PLUGIN_ROOT}/skills/hours-report/scripts/session_hours.py" \
+python3 "${CLAUDE_SKILL_DIR}/scripts/session_hours.py" \
   --since 2026-08-11 \
   --label ios=-Acme-widgets-ios \
   --label android=-Acme-widgets-android \
@@ -87,8 +87,9 @@ Include:
   IDE, on a device, in a web console, or reviewing PRs is invisible, so the figure is a
   floor. Name the specific days most affected.
 
-Do not pad the estimate to look better and do not round toward a billable number. If the
-person plans to invoice from this, the caveats are the most important part of the page.
+Do not pad the estimate to look better, and round only by the stated increment (15 minutes
+unless `--round` says otherwise), never further. If the person plans to invoice from this,
+the caveats are the most important part of the page.
 
 ## 5. Publish it
 
