@@ -94,7 +94,9 @@ the caveats are the most important part of the page.
 ## 5. Publish it
 
 These reports get forwarded — to a client, a partner, an accountant. Publish as an artifact
-and hand over the link. Load `artifact-design`, then follow
+and hand over the link. Before you write the page, read the page rules of the tool that
+publishes it: the artifacts server's `guide`, topics `pages` and `design`, or the
+`artifact-design` skill where a session has that instead. Then follow
 `references/report-design.md` for the visual identity, so repeat reports for the same
 person look like a series rather than a fresh invention each time.
 

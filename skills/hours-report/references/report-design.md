@@ -5,7 +5,9 @@ people who will scan for one number and then look for a reason to trust it. Desi
 that: legible figures, visible method, no salesmanship.
 
 Keep this identity stable across reports for the same person — repeat reports should read
-as a series. Load `artifact-design` first; this narrows it, it does not replace it.
+as a series. Read the publishing tool's page rules first ("Publish it" in `SKILL.md` says
+where they are). They decide how the page must work: its title, both themes, a phone's
+width. This file decides how it looks, and wins where the two differ on that.
 
 ## The reference identity: greenbar
 
